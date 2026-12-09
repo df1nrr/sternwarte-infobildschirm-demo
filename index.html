@@ -249,8 +249,8 @@ if (OVERVIEW) {
   </style>
   <header><h1>Vorschau der Infobildschirme</h1><p>So sieht das Team beide Bildschirme im Browser – auch wenn sie aus sind. Demo mit Beispielinhalten.</p></header>
   <nav><a href="#innen">Innen bearbeiten (Demo)</a><a href="#aussen">Außen bearbeiten (Demo)</a></nav>
-  <main><figure><figcaption>Innen (Foyer)</figcaption><div class="frame"><iframe src="index.html#innen-embed" title="Bildschirm innen"></iframe></div></figure>
-  <figure><figcaption>Außen (Eingang)</figcaption><div class="frame"><iframe src="index.html#aussen-embed" title="Bildschirm außen"></iframe></div></figure></main>`;
+  <main><figure><figcaption>Innen (Foyer)</figcaption><div class="frame"><iframe src="index.html?preview#innen-embed" title="Bildschirm innen"></iframe></div></figure>
+  <figure><figcaption>Außen (Eingang)</figcaption><div class="frame"><iframe src="index.html?preview#aussen-embed" title="Bildschirm außen"></iframe></div></figure></main>`;
   addEventListener('hashchange', () => location.reload());
 } else {
 
