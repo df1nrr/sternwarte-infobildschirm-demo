@@ -230,7 +230,7 @@ let SCREEN = normScreen(new URLSearchParams(location.search).get('screen') || HA
 if (SCREEN !== 'aussen') SCREEN = 'innen';
 const P = () => CONFIG.profiles[SCREEN];
 let demo = false;
-const PREVIEW = /[?&]preview/.test(location.search);   // Vorschau im Browser: kein Nachtmodus, Hinweis oben
+const PREVIEW = true;   // Demo-Seite: immer Vorschau (kein Nachtmodus, Hinweis oben)
 
 /* ---------- Übersicht beider Bildschirme (#uebersicht) ---------- */
 if (OVERVIEW) {
